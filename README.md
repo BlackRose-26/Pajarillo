@@ -1,4 +1,3 @@
-# 🌹 BlackRose: Dodge the Creeps
 
 ## 🎮 Description
 **BlackRose: Dodge the Creeps** is a fast-paced survival dodge game developed using the **Godot Engine**.  
@@ -63,7 +62,6 @@ To address this:
 
 ## 👨‍💻 Credits
 - **Developer:** Pajarillo  
-- **Gamer Tag:** BlackRose  
 
 ---
 
